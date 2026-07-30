@@ -5,11 +5,11 @@ export function OnboardingPage() {
   const navigate = useNavigate();
 
   const handleCustomerClick = () => {
-    navigate("/login", { state: { role: "customer" } });
+    navigate("/signup/customer");
   };
 
   const handleOwnerClick = () => {
-    navigate("/login", { state: { role: "owner" } });
+    navigate("/signup/owner");
   };
 
   return (

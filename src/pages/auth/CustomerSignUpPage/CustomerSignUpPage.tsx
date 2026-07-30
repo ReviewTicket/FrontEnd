@@ -1,3 +1,5 @@
+import { SignUpForm } from "../SignUpForm";
+
 export function CustomerSignUpPage() {
-  return <p>Customer Sign Up</p>;
+  return <SignUpForm role="CUSTOMER" />;
 }
